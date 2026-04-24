@@ -26,7 +26,7 @@ COPY package.json ./
 
 # Variables par défaut (surchargées par docker-compose)
 ENV NODE_ENV=production \
-    PORT=3000 \
+    PORT=3002 \
     DB_HOST=database \
     DB_PORT=5432 \
     DB_NAME=tasks \
@@ -36,9 +36,9 @@ ENV NODE_ENV=production \
 RUN chown -R appuser:appgroup /app
 USER appuser
 
-EXPOSE 3000
+EXPOSE 3002
 
 HEALTHCHECK --interval=15s --timeout=5s --retries=5 --start-period=30s \
-    CMD wget -qO- http://localhost:3000/health || exit 1
+    CMD wget -qO- http://localhost:3002/health || exit 1
 
 CMD ["node", "src/index.js"]

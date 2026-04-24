@@ -11,7 +11,7 @@ COPY docker-entrypoint.sh /docker-entrypoint.sh
 RUN chmod +x /docker-entrypoint.sh
 
 # Variable d'environnement pour l'URL du backend (surchargée via docker-compose)
-ENV API_URL=http://localhost:3000
+ENV API_URL=http://localhost:3002
 
 # Exposer le port 80
 EXPOSE 80
