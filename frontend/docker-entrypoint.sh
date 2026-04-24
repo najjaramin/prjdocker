@@ -7,3 +7,4 @@ echo "✅ env.js généré : API_URL=${API_URL}"
 
 # Lancer nginx
 exec nginx -g "daemon off;"
+echo "window.API_URL='http://backend:3002';" > /usr/share/nginx/html/env.js
